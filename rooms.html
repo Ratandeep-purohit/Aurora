@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms & Suites | Hotel Aurora</title>
+    <meta name="description"
+        content="Explore our luxurious rooms and suites. Comfort, style, and elegance await you at Hotel Aurora.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+            height: 40vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            text-align: center;
+            margin-top: -80px;
+            padding-top: 80px;
+        }
+
+        .page-header h1 {
+            font-size: 3rem;
+            color: #fff;
+        }
+
+        .room-detail-grid {
+            display: grid;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .room-detail-card {
+            display: flex;
+            background: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            flex-direction: column;
+        }
+
+        @media (min-width: 768px) {
+            .room-detail-card {
+                flex-direction: row;
+                height: 400px;
+            }
+
+            .room-detail-img {
+                flex: 1;
+            }
+
+            .room-detail-info {
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+            }
+        }
+
+        .room-detail-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .room-detail-info {
+            padding: 40px;
+        }
+
+        .room-features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 20px 0;
+            color: #555;
+        }
+
+        .room-features span {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.9rem;
+            background: #f4f4f4;
+            padding: 5px 10px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Hotel <span>Aurora</span></a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rooms.html" class="active">Rooms</a></li>
+                    <li><a href="amenities.html">Amenities</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#" class="btn-book-nav">Book Now</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Our Accommodations</h1>
+            <p>Choose the perfect room for your stay</p>
+        </div>
+    </div>
+
+    <!-- Rooms List -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="room-detail-grid">
+
+                <!-- Deluxe Room -->
+                <div class="room-detail-card">
+                    <div class="room-detail-img">
+                        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=800&q=80"
+                            alt="Deluxe Room">
+                    </div>
+                    <div class="room-detail-info">
+                        <h2>Deluxe Room</h2>
+                        <p>Enjoy a comfortable stay in our Deluxe Room, featuring modern decor and all the amenities you
+                            need for a relaxing visit.</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> King Bed</span>
+                            <span><i class="fas fa-user"></i> 2 Guests</span>
+                            <span><i class="fas fa-wifi"></i> Free Wifi</span>
+                            <span><i class="fas fa-tv"></i> Smart TV</span>
+                        </div>
+                        <div class="price">$150 / Night</div>
+                        <a href="#" class="btn btn-book-nav">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Premium Suite -->
+                <div class="room-detail-card">
+                    <div class="room-detail-img">
+                        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80"
+                            alt="Premium Suite">
+                    </div>
+                    <div class="room-detail-info">
+                        <h2>Premium Suite</h2>
+                        <p>Upgrade your experience with our Premium Suite. Extra space, stunning city views, and a
+                            dedicated workspace for business travelers.</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> King Bed</span>
+                            <span><i class="fas fa-couch"></i> Living Area</span>
+                            <span><i class="fas fa-city"></i> City View</span>
+                            <span><i class="fas fa-coffee"></i> Coffee Maker</span>
+                        </div>
+                        <div class="price">$250 / Night</div>
+                        <a href="#" class="btn btn-book-nav">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Royal Suite -->
+                <div class="room-detail-card">
+                    <div class="room-detail-img">
+                        <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=800&q=80"
+                            alt="Royal Suite">
+                    </div>
+                    <div class="room-detail-info">
+                        <h2>Royal Suite</h2>
+                        <p>The ultimate in luxury. Our Royal Suite offers expansive living areas, a private jacuzzi, and
+                            premier butler service for unmatched indulgence.</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> California King</span>
+                            <span><i class="fas fa-hot-tub"></i> Private Jacuzzi</span>
+                            <span><i class="fas fa-glass-cheers"></i> Mini Bar</span>
+                            <span><i class="fas fa-concierge-bell"></i> Butler</span>
+                        </div>
+                        <div class="price">$450 / Night</div>
+                        <a href="#" class="btn btn-book-nav">Book Now</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Hotel Aurora</h4>
+                    <p>Luxury accommodation for the modern traveler. Experience the best hospitality in town.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="amenities.html">Amenities</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Luxury Blvd, Metropolis</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@hotelaurora.com</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <p>&copy; 2024 Hotel Aurora. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
